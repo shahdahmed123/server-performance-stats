@@ -28,7 +28,7 @@ No additional packages are required.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/server-performance-stats.git
+https://github.com/shahdahmed123/server-performance-stats.git
 ```
 
 Go to the project directory:
@@ -94,5 +94,9 @@ PID COMMAND %MEM
 
 ## Project URL
 
+Roadmap.sh Project:
 https://roadmap.sh/projects/server-stats
+
+GitHub Repository:
+https://github.com/shahdahmed123/server-performance-stats
 
